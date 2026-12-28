@@ -123,6 +123,25 @@ h1,h2,.big,.big2{font-family:'Playfair Display',Georgia,serif!important;letter-s
 .cap{position:absolute;left:0;right:0;bottom:9%;text-align:center;font:700 clamp(30px,8vw,64px)/1.1 'Playfair Display',serif;padding:0 20px;text-shadow:0 4px 24px #000;pointer-events:none}
 .curtain{margin-inline:calc(50% - 50vw);height:90px;background:repeating-linear-gradient(90deg,#3d0510 0,#c4102e 40px,#3d0510 80px);border-radius:0 0 50% 50%/0 0 30px 30px}
 @media (prefers-reduced-motion:reduce){.blob,.rec i{animation:none}}
+/* inner sections, cinema */
+main{gap:88px}
+main h2,.big{font-size:clamp(36px,10vw,64px)!important;line-height:1.05;text-align:center;margin:0 0 22px!important;text-shadow:0 0 40px #d4122f88}
+main h2::after{content:"";display:block;width:56px;height:3px;background:var(--accent);margin:16px auto 0;box-shadow:0 0 16px var(--accent)}
+.lead{text-align:center;margin-inline:auto!important}
+.case,.intro,details,ol li{background:linear-gradient(160deg,#22131a,#130b0e);border:1px solid #ffffff14;border-radius:22px;box-shadow:0 20px 40px #0008,inset 0 1px 0 #ffffff14}
+.intro h2{font-size:clamp(30px,8vw,48px)!important}.intro h2 span{color:#ff5a6e}
+.stats{border:0;padding:0;margin-bottom:0}
+.stats>div{background:linear-gradient(160deg,#d4122f,#4a0410);border-radius:18px;padding:18px 8px;text-align:center}
+.stats .num,.stats span{color:#fff}
+.item{filter:drop-shadow(0 0 18px #d4122f55)}
+.stage{background:radial-gradient(circle at 50% 55%,#d4122f66,transparent 65%);padding:10px 0}
+.detail{text-align:center}.detail h3{font-family:'Playfair Display',serif;font-size:28px}.price{font-size:34px}
+.tote{color:#141113}
+ol li{padding:18px;margin-bottom:14px;border-top:1px solid #ffffff14}
+details{padding:18px;margin-bottom:12px}summary{list-style:none;display:flex;justify-content:space-between;gap:10px}summary::after{content:"+";color:#ff3b53;font-size:22px;line-height:1}details[open] summary::after{content:"−"}
+#aloqa{background:radial-gradient(circle at 50% 0,#d4122f,#3a040d 75%);text-align:center;padding:36px 18px}
+#aloqa .row{justify-content:center}#aloqa .btn{background:#f5e8e1;color:#4a0410}#aloqa .ghost{background:transparent;color:#fff;border-color:#fff8}
+#aloqa h2::after{background:#fff}
 </style>
 <style>body{margin:0}</style>
 </head>
@@ -137,14 +156,12 @@ h1,h2,.big,.big2{font-family:'Playfair Display',Georgia,serif!important;letter-s
 </section>
 <section class="tun" id="tun"><div class="stick" id="stick"><div class="cap" id="cap">Hammasi bitta videodan boshlanadi</div></div></section>
 <div class="curtain" aria-hidden="true"></div>
-<section class="intro">
-  <h1>5$ bilan <span>nechta mijoz</span> yozadi?</h1>
-  <div class="count" id="n">0</div>
-  <small>ta xabar</small>
-  <div class="feed" id="feed" aria-hidden="true"></div>
-  <button class="btn go" type="button" id="go">▶ Reklamani yoqish</button>
-  <small style="margin-top:18px;font-size:12px">Namoyish: eng yaxshi kunimda 5$ bilan 100 dan ortiq odam yozgan. Xabarlar matni namuna. Sizdagi natija boshqacha bo‘lishi mumkin.</small>
+<section class="stats" aria-label="Natijalar">
+  <div><div class="num">1</div><span>yillik tajriba</span></div>
+  <div><div class="num">150+</div><span>men bilan ishlagan odam</span></div>
+  <div><div class="num">100+</div><span>1 kunda yozgan odam (target natijam)</span></div>
 </section>
+
 <section>
   <h2 class="big2">Videolarim</h2>
   <p class="lead" style="margin:0 0 20px">Videoni bosib ko‘ring. <a href="https://www.instagram.com/mirjaloll.ai/" target="_blank" rel="noopener">@mirjaloll.ai</a></p>
@@ -196,7 +213,7 @@ h1,h2,.big,.big2{font-family:'Playfair Display',Georgia,serif!important;letter-s
 </section>
 <section>
   <div class="rail" id="rail"></div>
-  <h2 class="big">Ilgich</h2>
+  <h2 class="big">Xizmatlar</h2>
   <p class="lead" style="margin:0 0 14px">Suring, bittasini tanlang va savatga qo‘shing.</p>
   <div class="case detail" aria-live="polite">
     <div class="stage" id="stage"></div>
@@ -210,12 +227,14 @@ h1,h2,.big,.big2{font-family:'Playfair Display',Georgia,serif!important;letter-s
   </div>
 </section>
 
-<section class="stats" aria-label="Natijalar">
-  <div><div class="num">1</div><span>yillik tajriba</span></div>
-  <div><div class="num">150+</div><span>men bilan ishlagan odam</span></div>
-  <div><div class="num">100+</div><span>1 kunda yozgan odam (target natijam)</span></div>
+<section class="intro">
+  <h2>5$ bilan <span>nechta mijoz</span> yozadi?</h2>
+  <div class="count" id="n">0</div>
+  <small>ta xabar</small>
+  <div class="feed" id="feed" aria-hidden="true"></div>
+  <button class="btn go" type="button" id="go">▶ Reklamani yoqish</button>
+  <small style="margin-top:18px;font-size:12px">Namoyish: eng yaxshi kunimda 5$ bilan 100 dan ortiq odam yozgan. Xabarlar matni namuna. Sizdagi natija boshqacha bo‘lishi mumkin.</small>
 </section>
-
 <section class="case">
   <h2>Target natijasi</h2>
   <p>Kuniga <b>5$</b> lik target yoqdim va 1 kunda kamida <b>100 ta odam</b> yozdi.</p>
