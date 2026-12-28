@@ -142,6 +142,23 @@ details{padding:18px;margin-bottom:12px}summary{list-style:none;display:flex;jus
 #aloqa{background:radial-gradient(circle at 50% 0,#d4122f,#3a040d 75%);text-align:center;padding:36px 18px}
 #aloqa .row{justify-content:center}#aloqa .btn{background:#f5e8e1;color:#4a0410}#aloqa .ghost{background:transparent;color:#fff;border-color:#fff8}
 #aloqa h2::after{background:#fff}
+/* finale */
+main{padding-bottom:0}
+#aloqa.fin{position:relative;overflow:hidden;margin-inline:calc(50% - 50vw);border:0;border-radius:0;box-shadow:none;padding:60px max(18px,env(safe-area-inset-right,0px)) 48px max(18px,env(safe-area-inset-left,0px));min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;background:radial-gradient(circle at 50% 30%,#5a0715,#0c0709 70%)}
+.fin .orb{width:min(72vw,340px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 45% 35%,#ff1f3d,#a20a22 60%,#4a0410);box-shadow:0 0 110px #d4122faa;display:grid;place-items:center;font:700 130px 'Playfair Display',serif;transform:scale(.6);transition:transform 1s cubic-bezier(.2,1.4,.4,1)}
+.fin.on .orb{transform:scale(1)}
+.chrome{position:relative;margin-top:-52px;font:800 clamp(52px,16.5vw,170px)/1 'Playfair Display',serif;white-space:nowrap;background:linear-gradient(180deg,#fff 0,#b9b9c2 28%,#2a2a32 48%,#ff2b47 62%,#f7f7fb 80%,#6d6d78);background-size:100% 200%;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 8px 10px #000a);animation:shine 4s ease-in-out infinite alternate}
+.chrome span{display:inline-block;opacity:1;transform:translateY(60px) rotate(8deg);transition:transform .7s cubic-bezier(.2,1.6,.4,1);background:inherit;-webkit-background-clip:text;background-clip:text}
+.fin.on .chrome span{transform:none}
+@keyframes shine{to{background-position:0 60%}}
+.fin h2.say{margin:26px 0 8px!important}.fin h2.say::after{display:none}
+.info{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 28px;margin:8px 0 18px;color:var(--mute);font-size:13px;text-align:center}.info b{display:block;color:var(--fg);font-size:16px}
+.petal{position:absolute;top:-30px;width:16px;height:24px;border-radius:80% 0 80% 0;background:linear-gradient(#ff3b53,#7a0618);animation:fall linear infinite;pointer-events:none}
+@keyframes fall{to{transform:translate(60px,110vh) rotate(520deg)}}
+.fin .blob.a{top:8%;left:6%}.fin .blob.b{top:22%;right:6%}
+@media (prefers-reduced-motion:reduce){.petal{display:none}.chrome{animation:none}}
+.chrome span{background:linear-gradient(180deg,#fff 0,#b9b9c2 28%,#2a2a32 48%,#ff2b47 62%,#f7f7fb 80%,#6d6d78);-webkit-background-clip:text;background-clip:text;color:transparent}.chrome{background:none}
+#aloqa.fin .btn.ghost{background:transparent;color:#fff;border:1px solid #fff6}
 </style>
 <style>body{margin:0}</style>
 </head>
@@ -261,16 +278,28 @@ details{padding:18px;margin-bottom:12px}summary{list-style:none;display:flex;jus
   <details><summary>Qachon bog‘lanish mumkin?</summary><p>Dushanbadan shanbagacha, 9:00 dan 22:00 gacha.</p></details>
 </section>
 
-<section id="aloqa" class="case">
-  <h2>Bog‘lanish</h2>
-  <p>Ish vaqtim: dushanbadan shanbagacha, 9:00 dan 22:00 gacha.</p>
-  <div class="phone" id="num">+998 50 113 02 84</div>
+<section id="aloqa" class="fin">
+  <i class="petal" style="left:5%;animation-duration:9s;animation-delay:-1s" aria-hidden="true"></i><i class="petal" style="left:18%;animation-duration:13s;animation-delay:-7s" aria-hidden="true"></i><i class="petal" style="left:34%;animation-duration:11s;animation-delay:-4s" aria-hidden="true"></i><i class="petal" style="left:56%;animation-duration:15s;animation-delay:-9s" aria-hidden="true"></i><i class="petal" style="left:71%;animation-duration:10s;animation-delay:-2s" aria-hidden="true"></i><i class="petal" style="left:83%;animation-duration:12s;animation-delay:-6s" aria-hidden="true"></i><i class="petal" style="left:93%;animation-duration:14s;animation-delay:-11s" aria-hidden="true"></i><div class="blob a"></div><div class="blob b"></div>
+  <div class="orb" role="img" aria-label="Mirjalol">M</div>
+  <div class="chrome" role="img" aria-label="Mirjalol"><span style="transition-delay:0.00s" aria-hidden="true">M</span><span style="transition-delay:0.07s" aria-hidden="true">I</span><span style="transition-delay:0.14s" aria-hidden="true">R</span><span style="transition-delay:0.21s" aria-hidden="true">J</span><span style="transition-delay:0.28s" aria-hidden="true">A</span><span style="transition-delay:0.35s" aria-hidden="true">L</span><span style="transition-delay:0.42s" aria-hidden="true">O</span><span style="transition-delay:0.49s" aria-hidden="true">L</span></div>
+  <h2 class="say">Navbat sizda!</h2>
+  <div class="info">
+    <div>Ish vaqti<b>Du–Sha, 9:00–22:00</b></div>
+    <div>Telefon<b id="num" style="user-select:all">+998 50 113 02 84</b></div>
+    <div>Instagram<b>@mirjaloll.ai</b></div>
+  </div>
   <div class="row">
-    <a class="btn" href="tel:+998501130284">Qo‘ng‘iroq qilish</a>
+    <a class="btn" href="tel:+998501130284">Buyurtma</a>
+    <a class="btn ghost" href="https://t.me/MIRJALOLAII" target="_blank" rel="noopener">Telegram</a>
+    <a class="btn ghost" href="https://www.instagram.com/mirjaloll.ai/" target="_blank" rel="noopener">Instagram</a>
     <button class="btn ghost" id="copy" type="button">Raqamni nusxalash</button>
   </div>
 </section>
 </main>
+<script>
+(function(){var f=document.getElementById('aloqa');function c(){if(f.getBoundingClientRect().top<innerHeight*.6)f.classList.add('on')}addEventListener('scroll',c,{passive:true});c()})();
+</script>
+
 <script>
 (function(){
 var st=document.getElementById('stick'),tun=document.getElementById('tun'),cap=document.getElementById('cap'),tc=document.getElementById('tc');
