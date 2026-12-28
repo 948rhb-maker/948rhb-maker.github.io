@@ -70,11 +70,56 @@ h2{font-size:34px}
 .tote::before{content:"";position:absolute;top:-22px;left:26px;width:40px;height:22px;border:3px solid var(--fg);border-bottom:0;border-radius:20px 20px 0 0}
 .tote.up{bottom:calc(30px + env(safe-area-inset-bottom,0px))}
 .big{font-size:clamp(56px,18vw,120px);line-height:1;margin:6px 0}
+.intro{background:#141113;color:#fff;border-radius:18px;padding:24px 18px;text-align:center;overflow:hidden}
+.intro h1{font-size:clamp(30px,9vw,52px)}.intro h1 span{color:#ff5a6e}
+.count{font:800 clamp(88px,30vw,170px)/1 Manrope,system-ui,sans-serif;font-variant-numeric:tabular-nums;margin:14px 0 0}
+.intro small{display:block;color:#bdb3ba;line-height:1.4}
+.feed{height:180px;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;overflow:hidden;margin:14px 0;text-align:left}
+.note{background:#fff;color:#141113;border-radius:14px;padding:8px 12px;font-size:14px;flex:none;animation:pop .3s ease}
+@keyframes pop{from{transform:translateY(24px) scale(.9)}to{transform:none}}
+.go{background:#ff3b53!important;color:#fff!important;font-size:19px;padding:16px 26px;border-radius:40px!important;animation:pulse 1.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 #ff3b5399}100%{box-shadow:0 0 0 18px #ff3b5300}}
+@media (prefers-reduced-motion:reduce){.go,.note{animation:none}}
+.swarm{display:grid;grid-template-columns:repeat(2,160px);justify-content:space-around;gap:30px 8px}
+@media (min-width:640px){.swarm{grid-template-columns:repeat(4,160px)}}
+.fly{animation:fly 6s ease-in-out infinite;text-align:center}
+.fly:nth-child(2n){animation-duration:7.3s;animation-delay:-2s;margin-top:28px}
+.fly:nth-child(3n){animation-duration:5.4s;animation-delay:-3s}
+@keyframes fly{0%,100%{transform:translate(0,0) rotate(-3deg)}33%{transform:translate(5px,-12px) rotate(2deg)}66%{transform:translate(-5px,-5px) rotate(4deg)}}
+.frame{position:relative;width:160px;height:222px;overflow:hidden;border-radius:16px;background:linear-gradient(160deg,#9b1c2c,#141113);box-shadow:0 14px 26px #0004}
+.frame a{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-weight:700;font-size:13px}
+.frame iframe{position:absolute;left:0;top:-27px;width:326px;height:580px;border:0;transform:scale(.491);transform-origin:top left}
+.fly b{display:inline-block;margin-top:-14px;position:relative;background:#141113;color:#fff;border-radius:20px;padding:5px 14px;font-size:15px}
+main section p a{color:var(--accent)}
+.big2{font-size:clamp(28px,8vw,44px);line-height:1.1}
+@media (prefers-reduced-motion:reduce){.fly{animation:none}}
 </style>
 <style>body{margin:0}</style>
 </head>
 <body>
 <main>
+<section class="intro">
+  <h1>5$ bilan <span>nechta mijoz</span> yozadi?</h1>
+  <div class="count" id="n">0</div>
+  <small>ta xabar</small>
+  <div class="feed" id="feed" aria-hidden="true"></div>
+  <button class="btn go" type="button" id="go">▶ Reklamani yoqish</button>
+  <small style="margin-top:18px;font-size:12px">Namoyish: eng yaxshi kunimda 5$ bilan 100 dan ortiq odam yozgan. Xabarlar matni namuna. Sizdagi natija boshqacha bo‘lishi mumkin.</small>
+</section>
+<section>
+  <h2 class="big2">Millionlab ko‘rilgan videolarim</h2>
+  <p class="lead" style="margin:0 0 20px">Videoni bosib ko‘ring. <a href="https://www.instagram.com/mirjaloll.ai/" target="_blank" rel="noopener">@mirjaloll.ai</a></p>
+  <div class="swarm">
+<div class="fly"><div class="frame"><a href="https://www.instagram.com/reel/DhNsppcBIst/" target="_blank" rel="noopener">▶ Instagramda ko‘rish</a><iframe src="https://www.instagram.com/reel/DhNsppcBIst/embed/" loading="lazy" scrolling="no" title="Reels, 2,4 mln ko‘rish"></iframe></div><b>👁 2,4 mln</b></div>
+<div class="fly"><div class="frame"><a href="https://www.instagram.com/reel/DgCnrzmtzwN/" target="_blank" rel="noopener">▶ Instagramda ko‘rish</a><iframe src="https://www.instagram.com/reel/DgCnrzmtzwN/embed/" loading="lazy" scrolling="no" title="Reels, 310 ming ko‘rish"></iframe></div><b>👁 310 ming</b></div>
+<div class="fly"><div class="frame"><a href="https://www.instagram.com/reel/Dedf8w4PbR-/" target="_blank" rel="noopener">▶ Instagramda ko‘rish</a><iframe src="https://www.instagram.com/reel/Dedf8w4PbR-/embed/" loading="lazy" scrolling="no" title="Reels, 90,6 ming ko‘rish"></iframe></div><b>👁 90,6 ming</b></div>
+<div class="fly"><div class="frame"><a href="https://www.instagram.com/reel/DfL6FUWoYxj/" target="_blank" rel="noopener">▶ Instagramda ko‘rish</a><iframe src="https://www.instagram.com/reel/DfL6FUWoYxj/embed/" loading="lazy" scrolling="no" title="Reels, 89,9 ming ko‘rish"></iframe></div><b>👁 89,9 ming</b></div>
+<div class="fly"><div class="frame"><a href="https://www.instagram.com/reel/Def-8HXIqmK/" target="_blank" rel="noopener">▶ Instagramda ko‘rish</a><iframe src="https://www.instagram.com/reel/Def-8HXIqmK/embed/" loading="lazy" scrolling="no" title="Reels, 35,6 ming ko‘rish"></iframe></div><b>👁 35,6 ming</b></div>
+<div class="fly"><div class="frame"><a href="https://www.instagram.com/reel/Dfw02CXND0D/" target="_blank" rel="noopener">▶ Instagramda ko‘rish</a><iframe src="https://www.instagram.com/reel/Dfw02CXND0D/embed/" loading="lazy" scrolling="no" title="Reels, 26,1 ming ko‘rish"></iframe></div><b>👁 26,1 ming</b></div>
+<div class="fly"><div class="frame"><a href="https://www.instagram.com/reel/DfP0cFNtUgD/" target="_blank" rel="noopener">▶ Instagramda ko‘rish</a><iframe src="https://www.instagram.com/reel/DfP0cFNtUgD/embed/" loading="lazy" scrolling="no" title="Reels, 21,2 ming ko‘rish"></iframe></div><b>👁 21,2 ming</b></div>
+<div class="fly"><div class="frame"><a href="https://www.instagram.com/reel/Dfgx175tIyk/" target="_blank" rel="noopener">▶ Instagramda ko‘rish</a><iframe src="https://www.instagram.com/reel/Dfgx175tIyk/embed/" loading="lazy" scrolling="no" title="Reels, 17,4 ming ko‘rish"></iframe></div><b>👁 17,4 ming</b></div>
+  </div>
+</section>
 <section>
   <div class="rail" id="rail"></div>
   <h2 class="big">Ilgich</h2>
@@ -94,7 +139,7 @@ h2{font-size:34px}
 <header class="hero">
   <div class="ava" role="img" aria-label="Mirjalol">M</div>
   <p class="role">AI mutaxassisi va targetolog</p>
-  <h1>Assalomu alaykum, men Mirjalolman</h1>
+  <h2>Assalomu alaykum, men Mirjalolman</h2>
   <p class="lead">Sizni qilgan ishlarim bilan tanishtiraman. 1 yillik tajribam bor, 150 dan ortiq odam bilan ishlaganman va ular hozirgacha men bilan ishlab kelyapti.</p>
   <a class="btn" href="#aloqa">Bog‘lanish</a>
 </header>
@@ -141,6 +186,17 @@ h2{font-size:34px}
   </div>
 </section>
 </main>
+<script>
+(function(){
+var b=document.getElementById('go'),n=document.getElementById('n'),f=document.getElementById('feed');
+var M=['Assalomu alaykum, narxi qancha?','Manzilingiz qayerda?','Bugun buyurtma bersam bo‘ladimi?','Batafsil ma’lumot bering','Yetkazib berish bormi?','Qachon bog‘lanasiz?'];
+b.onclick=function(){var c=0,k=0;b.disabled=true;b.style.animation='none';f.innerHTML='';
+var t=setInterval(function(){c=Math.min(100,c+2);n.textContent=c<100?c:'100+';
+if(c%6==0){var d=document.createElement('div');d.className='note';d.textContent='💬 '+M[k++%M.length];f.appendChild(d);if(f.children.length>4)f.firstChild.remove()}
+if(c>=100){clearInterval(t);b.disabled=false;b.textContent='↻ Yana bir marta'}},90)};
+})();
+</script>
+
 <div class="tote" aria-hidden="true">MJ</div>
 <script>
 (function(){
