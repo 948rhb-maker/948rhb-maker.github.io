@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mirjalol - AI mutaxassisi va targetolog</title>
+<meta name="description" content="Mirjalol: AI mutaxassisi va targetolog. Target reklama va AI xizmatlari. Telefon: +998 50 113 02 84.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700&family=Manrope:wght@400;500;700&display=swap">
+<style>
+/* Layout: chat-inbox hero, stat strip, services, hours, contact */
+:root{--bg:#f3f6fb;--card:#fff;--fg:#111a2e;--mute:#55617a;--accent:#1f5eff;--on:#fff;--line:#d9e0ee}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1322;--card:#161e33;--fg:#eaf0ff;--mute:#9daac6;--accent:#6b94ff;--on:#0d1322;--line:#27314d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d1322;--card:#161e33;--fg:#eaf0ff;--mute:#9daac6;--accent:#6b94ff;--on:#0d1322;--line:#27314d;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 Manrope,system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding-block:32px 48px;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:44px}
+h1,h2,.num{font-family:Unbounded,system-ui,sans-serif;line-height:1.2;margin:0;text-wrap:balance}
+h1{font-size:clamp(28px,8vw,46px)}h2{font-size:20px;margin-bottom:16px}p{margin:0}
+.role{color:var(--accent);font-weight:700;margin-bottom:10px}
+.lead{color:var(--mute);margin-top:14px;max-width:52ch}
+.btn{display:inline-block;background:var(--accent);color:var(--on);border:0;border-radius:10px;padding:13px 20px;font:700 16px Manrope,system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.btn:focus-visible{outline:3px solid var(--fg);outline-offset:2px}
+.hero .btn{margin-top:22px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--line);padding-block:18px;gap:12px}
+.stats>div{min-width:0}
+.num{font-size:clamp(22px,6.5vw,36px);color:var(--accent)}
+.stats span{display:block;color:var(--mute);font-size:13px;line-height:1.4;margin-top:4px}
+.case{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.chat{display:flex;flex-direction:column;gap:10px;margin-top:16px}
+.msg{align-self:flex-start;background:var(--bg);border-radius:14px 14px 14px 4px;padding:10px 14px;max-width:90%}
+.msg.me{align-self:flex-end;background:var(--accent);color:var(--on);border-radius:14px 14px 4px 14px}
+ul{list-style:none;padding:0;margin:0}
+li{padding:14px 0;border-top:1px solid var(--line)}li b{display:block}li span{color:var(--mute)}
+.phone{font:700 clamp(22px,7vw,32px) Unbounded,system-ui,sans-serif;margin:6px 0 16px;user-select:all;font-variant-numeric:tabular-nums}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.ghost{background:transparent;color:var(--fg);border:1px solid var(--line)}
+.ava{width:112px;height:112px;border-radius:50%;background:var(--accent);color:var(--on);display:grid;place-items:center;font:700 44px Unbounded,system-ui,sans-serif;margin-bottom:20px;object-fit:cover}
+ol{margin:0;padding:0;list-style:none;counter-reset:s}
+ol li{counter-increment:s;display:grid;grid-template-columns:36px 1fr;column-gap:12px}
+ol li::before{content:counter(s);grid-row:span 2;width:36px;height:36px;border-radius:50%;background:var(--accent);color:var(--on);display:grid;place-items:center;font-weight:700}
+details{border-top:1px solid var(--line);padding:14px 0}summary{cursor:pointer;font-weight:700}details p{color:var(--mute);margin-top:8px}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:no-preference){.msg{animation:up .6s ease both}.msg.me{animation-delay:.5s}@keyframes up{from{transform:translateY(12px)}to{transform:none}}.btn{transition:transform .15s}.btn:hover{transform:translateY(-2px)}}
+</style>
+<style>body{margin:0}</style>
+</head>
+<body>
+<main>
+<header class="hero">
+  <div class="ava" role="img" aria-label="Mirjalol">M</div>
+  <p class="role">AI mutaxassisi va targetolog</p>
+  <h1>Assalomu alaykum, men Mirjalolman</h1>
+  <p class="lead">Sizni qilgan ishlarim bilan tanishtiraman. 1 yillik tajribam bor, 150 dan ortiq odam bilan ishlaganman va ular hozirgacha men bilan ishlab kelyapti.</p>
+  <a class="btn" href="#aloqa">Bog‘lanish</a>
+</header>
+
+<section class="stats" aria-label="Natijalar">
+  <div><div class="num">1</div><span>yillik tajriba</span></div>
+  <div><div class="num">150+</div><span>men bilan ishlagan odam</span></div>
+  <div><div class="num">100+</div><span>1 kunda yozgan odam (target natijam)</span></div>
+</section>
+
+<section class="case">
+  <h2>Target natijasi</h2>
+  <p>Kuniga <b>5$</b> lik target yoqdim va 1 kunda kamida <b>100 ta odam</b> yozdi.</p>
+  <div class="chat">
+    <div class="msg">Mijozlarim aytgan fikr: shuncha yildan beri target yoqtiramiz, bunaqa natija bo‘lmagan edi.</div>
+    <div class="msg me">Rahmat! Natija uchun ishlayman.</div>
+  </div>
+</section>
+
+<section>
+  <h2>Xizmatlarim</h2>
+  <ul>
+    <li><b>Target reklama</b><span>Reklamani yoqib, sizga yozadigan mijozlarni olib kelaman.</span></li>
+    <li><b>Reklamani kuzatish</b><span>Reklama qanday ishlayotganini kuzatib, kerak bo‘lsa sozlamalarini o‘zgartiraman.</span></li>
+    <li><b>1 daqiqalik video: 25$</b></li>
+    <li><b>AI xizmatlari</b><span>Ishingizda sun’iy intellektdan foydalanishda yordam beraman.</span></li>
+  </ul>
+</section>
+
+<section>
+  <h2>Qanday ishlaymiz</h2>
+  <ol>
+    <li><b>Suhbat</b><span>Telefonda biznesingiz va maqsadingizni gaplashib olamiz.</span></li>
+    <li><b>Reja</b><span>Kimga va qancha byudjet bilan reklama ko‘rsatishni kelishamiz.</span></li>
+    <li><b>Ishga tushirish</b><span>Targetni yoqaman.</span></li>
+    <li><b>Natija</b><span>Nechta odam yozganini ko‘rib, keyingi qadamni belgilaymiz.</span></li>
+  </ol>
+</section>
+
+<section>
+  <h2>Ko‘p so‘raladigan savollar</h2>
+  <details><summary>Qancha byudjet kerak?</summary><p>Kuniga 5$ lik target bilan natija olganman. Sizga mos byudjetni suhbatda aniqlaymiz.</p></details>
+  <details><summary>Nechta odam yozadi?</summary><p>Bir kunda 100 dan ortiq odam yozgan natijam bor. Sizdagi son sohangiz, taklifingiz va byudjetga bog‘liq, shuning uchun uni oldindan kafolatlamayman.</p></details>
+  <details><summary>Qachon bog‘lanish mumkin?</summary><p>Dushanbadan shanbagacha, 9:00 dan 22:00 gacha.</p></details>
+</section>
+
+<section id="aloqa" class="case">
+  <h2>Bog‘lanish</h2>
+  <p>Ish vaqtim: dushanbadan shanbagacha, 9:00 dan 22:00 gacha.</p>
+  <div class="phone" id="num">+998 50 113 02 84</div>
+  <div class="row">
+    <a class="btn" href="tel:+998501130284">Qo‘ng‘iroq qilish</a>
+    <button class="btn ghost" id="copy" type="button">Raqamni nusxalash</button>
+  </div>
+</section>
+</main>
+<script>
+document.getElementById('copy').addEventListener('click',function(){
+  var b=this,el=document.getElementById('num');
+  function sel(){var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Raqam belgilandi'}
+  try{navigator.clipboard.writeText('+998501130284').then(function(){b.textContent='Nusxalandi'},sel)}catch(e){sel()}
+});
+</script>
+</body>
+</html>
