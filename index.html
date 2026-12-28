@@ -163,7 +163,7 @@ main{padding-bottom:0}
 .sun,.fin .orb{background:var(--me) center/cover!important;font-size:0!important}
 .eye{height:340vh;margin-inline:calc(50% - 50vw)}
 .eye .pin{position:sticky;top:0;height:100vh;overflow:hidden;background:#000}
-.eye .pic{position:absolute;left:50%;top:50%;width:min(100vw,86vh);aspect-ratio:1;background:var(--me) center/cover;transform-origin:38.4% 23.4%;will-change:transform}
+.eye .pic{position:absolute;left:50%;top:50%;width:min(88vw,60vh,460px);aspect-ratio:1;background:var(--me) center/cover;transform-origin:38.4% 23.4%;will-change:transform}
 .iris{position:absolute;left:50%;top:50%;width:120px;height:120px;margin:-60px;border-radius:50%;opacity:0;background:radial-gradient(circle,#120003 0 26%,transparent 27%),repeating-conic-gradient(#ff2b47 0 3deg,#7a0618 3deg 6deg,#ff8a5c 6deg 8deg);box-shadow:0 0 60px #d4122f,inset 0 0 24px 8px #2a0207;will-change:transform}
 </style>
 <style>body{margin:0}</style>
@@ -306,12 +306,12 @@ main{padding-bottom:0}
 <script>
 (function(){var e=document.getElementById('eye'),p=document.getElementById('pic'),i=document.getElementById('iris'),c=document.getElementById('ecap');
 function d(){var r=e.getBoundingClientRect(),q=Math.min(1,Math.max(0,-r.top/(r.height-innerHeight||1))),w=p.offsetWidth;
-var m=Math.min(1,q/.6),ease=m*m,k=1+ease*13,t=Math.min(1,m*1.8);
+var m=Math.min(1,q/.6),ease=m*m,k=1+ease*1.6,t=Math.min(1,m*1.8);
 /* bring the eye (38.4%,23.4%) to the middle while zooming into it */
 p.style.transform='translate('+(-w/2+t*w*.116)+'px,'+(-w/2+t*w*.266)+'px) scale('+k+')';
-i.style.opacity=Math.min(1,Math.max(0,(q-.45)/.15));
-i.style.transform='scale('+(1+Math.max(0,q-.5)*30)+') rotate('+q*180+'deg)';
-c.style.opacity=q<.45?1:Math.max(0,1-(q-.45)*10);p.style.opacity=q>.75?0:1}
+i.style.opacity=Math.min(1,Math.max(0,(q-.3)/.2));
+i.style.transform='scale('+(.4+Math.max(0,q-.3)*30)+') rotate('+q*180+'deg)';
+c.style.opacity=q<.45?1:Math.max(0,1-(q-.45)*10);p.style.opacity=Math.max(0,1-Math.max(0,q-.34)/.18)}
 addEventListener('scroll',d,{passive:true});addEventListener('resize',d);d()})();
 </script>
 
